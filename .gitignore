@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Build outputs
+dist/
+server/dist/
+client/dist/
+
+# Environment variables (NEVER commit actual secrets)
+.env
+.env.local
+.env.*.local
+server/.env
+client/.env
+
+# Local runtime persistence fallback
+server/data/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
